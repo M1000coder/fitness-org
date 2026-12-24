@@ -2,7 +2,10 @@
 
 ![PulseForge hero](assets/hero.svg)
 
-**Train smarter, recover better, stay consistent.**
+**Training, nutrition, recovery and consistency — planned as one system.**
+
+> Proof: 19 named agents from Iron Architect to Macro Mapper, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
