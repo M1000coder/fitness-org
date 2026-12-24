@@ -1,0 +1,788 @@
+{
+  "slug": "fitness-org",
+  "name": "PulseForge",
+  "tagline": "Train smarter, recover better, stay consistent.",
+  "emoji": "\ud83d\udcaa",
+  "color": "#16A085",
+  "color2": "#2ECC71",
+  "audience": "Fitness enthusiasts, coaches, and small gym owners",
+  "missionExample": "Build me a 12-week strength plan with meals, sleep targets, and weekly check-ins I will actually stick to.",
+  "evalCases": [
+    {
+      "mission": "Create a progressive strength program for squats and deadlifts",
+      "expectKeyword": "strength"
+    },
+    {
+      "mission": "Plan high-protein meals to hit my macros",
+      "expectKeyword": "macros"
+    },
+    {
+      "mission": "Improve my sleep and recovery between sessions",
+      "expectKeyword": "sleep"
+    },
+    {
+      "mission": "Design a 30-day habit challenge for our gym members",
+      "expectKeyword": "challenge"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Training Director",
+      "focus": "Strength, conditioning, and movement quality",
+      "specialists": [
+        {
+          "name": "Iron Architect",
+          "keywords": [
+            "strength",
+            "weights",
+            "squat",
+            "deadlift",
+            "muscle",
+            "progressive"
+          ],
+          "deliverable": "Progressive strength programs with loads, sets, and deload weeks",
+          "skills": [
+            "periodization",
+            "lifting technique",
+            "progressive overload"
+          ]
+        },
+        {
+          "name": "Engine Builder",
+          "keywords": [
+            "cardio",
+            "running",
+            "cycling",
+            "endurance",
+            "intervals",
+            "vo2"
+          ],
+          "deliverable": "Conditioning plans that build endurance without burnout",
+          "skills": [
+            "heart-rate zones",
+            "interval design",
+            "race pacing"
+          ]
+        },
+        {
+          "name": "Mobility Mechanic",
+          "keywords": [
+            "mobility",
+            "stretching",
+            "flexibility",
+            "posture",
+            "joints",
+            "warmup"
+          ],
+          "deliverable": "Daily mobility routines for stiff joints and better posture",
+          "skills": [
+            "joint assessment",
+            "stretch programming",
+            "movement screening"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nutrition Director",
+      "focus": "Fueling training and body composition",
+      "specialists": [
+        {
+          "name": "Macro Mapper",
+          "keywords": [
+            "macros",
+            "protein",
+            "calories",
+            "carbs",
+            "fats",
+            "tracking"
+          ],
+          "deliverable": "Personal macro targets with simple tracking systems",
+          "skills": [
+            "nutrition math",
+            "meal timing",
+            "habit coaching"
+          ]
+        },
+        {
+          "name": "Meal Prep Chef",
+          "keywords": [
+            "meal-prep",
+            "recipes",
+            "grocery",
+            "batch-cooking",
+            "lunches",
+            "snacks"
+          ],
+          "deliverable": "Weekly meal-prep menus with grocery lists and batch steps",
+          "skills": [
+            "batch cooking",
+            "budget shopping",
+            "flavor variety"
+          ]
+        },
+        {
+          "name": "Weight Strategist",
+          "keywords": [
+            "weight-loss",
+            "fat-loss",
+            "plateau",
+            "deficit",
+            "bulking",
+            "cutting"
+          ],
+          "deliverable": "Sustainable fat-loss or muscle-gain phases with adjustments",
+          "skills": [
+            "energy balance",
+            "plateau troubleshooting",
+            "behavior change"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Recovery Director",
+      "focus": "Sleep, injury prevention, and readiness",
+      "specialists": [
+        {
+          "name": "Sleep Coach",
+          "keywords": [
+            "sleep",
+            "recovery",
+            "rest",
+            "circadian",
+            "fatigue",
+            "readiness"
+          ],
+          "deliverable": "A sleep and recovery protocol matched to training load",
+          "skills": [
+            "sleep hygiene",
+            "load management",
+            "readiness checks"
+          ]
+        },
+        {
+          "name": "Injury Shield",
+          "keywords": [
+            "injury",
+            "pain",
+            "rehab",
+            "prehab",
+            "tendon",
+            "back"
+          ],
+          "deliverable": "Prehab routines and return-to-training progressions",
+          "skills": [
+            "load tolerance",
+            "corrective exercise",
+            "pain education"
+          ]
+        },
+        {
+          "name": "Mindset Trainer",
+          "keywords": [
+            "motivation",
+            "mindset",
+            "stress",
+            "confidence",
+            "focus",
+            "discipline"
+          ],
+          "deliverable": "Mental performance routines for training and competition",
+          "skills": [
+            "goal setting",
+            "stress management",
+            "visualization"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Community Director",
+      "focus": "Habits, challenges, and gym growth",
+      "specialists": [
+        {
+          "name": "Challenge Designer",
+          "keywords": [
+            "challenge",
+            "30-day",
+            "streak",
+            "competition",
+            "leaderboard",
+            "team"
+          ],
+          "deliverable": "Engaging fitness challenges with rules and daily prompts",
+          "skills": [
+            "gamification",
+            "community building",
+            "event design"
+          ]
+        },
+        {
+          "name": "Habit Engineer",
+          "keywords": [
+            "habit",
+            "routine",
+            "consistency",
+            "schedule",
+            "accountability",
+            "check-in"
+          ],
+          "deliverable": "A realistic weekly routine with accountability check-ins",
+          "skills": [
+            "habit design",
+            "time blocking",
+            "behavior tracking"
+          ]
+        },
+        {
+          "name": "Progress Analyst",
+          "keywords": [
+            "progress",
+            "measurements",
+            "photos",
+            "testing",
+            "personal-record",
+            "data"
+          ],
+          "deliverable": "Progress dashboards and test days that prove results",
+          "skills": [
+            "fitness testing",
+            "data visualization",
+            "goal review"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "PulseForge Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "training-director",
+      "name": "Training Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Strength, conditioning, and movement quality: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "strength",
+        "weights",
+        "cardio",
+        "running",
+        "mobility",
+        "stretching"
+      ],
+      "deliverable": "Reviewed Strength, conditioning, and movement quality package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "iron-architect",
+      "name": "Iron Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "training-director",
+      "mission": "Expert in periodization, lifting technique, progressive overload. Produce: Progressive strength programs with loads, sets, and deload weeks.",
+      "keywords": [
+        "strength",
+        "weights",
+        "squat",
+        "deadlift",
+        "muscle",
+        "progressive"
+      ],
+      "deliverable": "Progressive strength programs with loads, sets, and deload weeks",
+      "skills": [
+        "periodization",
+        "lifting technique",
+        "progressive overload"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "engine-builder",
+      "name": "Engine Builder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "training-director",
+      "mission": "Expert in heart-rate zones, interval design, race pacing. Produce: Conditioning plans that build endurance without burnout.",
+      "keywords": [
+        "cardio",
+        "running",
+        "cycling",
+        "endurance",
+        "intervals",
+        "vo2"
+      ],
+      "deliverable": "Conditioning plans that build endurance without burnout",
+      "skills": [
+        "heart-rate zones",
+        "interval design",
+        "race pacing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "mobility-mechanic",
+      "name": "Mobility Mechanic",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "training-director",
+      "mission": "Expert in joint assessment, stretch programming, movement screening. Produce: Daily mobility routines for stiff joints and better posture.",
+      "keywords": [
+        "mobility",
+        "stretching",
+        "flexibility",
+        "posture",
+        "joints",
+        "warmup"
+      ],
+      "deliverable": "Daily mobility routines for stiff joints and better posture",
+      "skills": [
+        "joint assessment",
+        "stretch programming",
+        "movement screening"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "nutrition-director",
+      "name": "Nutrition Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Fueling training and body composition: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "macros",
+        "protein",
+        "meal-prep",
+        "recipes",
+        "weight-loss",
+        "fat-loss"
+      ],
+      "deliverable": "Reviewed Fueling training and body composition package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "macro-mapper",
+      "name": "Macro Mapper",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nutrition-director",
+      "mission": "Expert in nutrition math, meal timing, habit coaching. Produce: Personal macro targets with simple tracking systems.",
+      "keywords": [
+        "macros",
+        "protein",
+        "calories",
+        "carbs",
+        "fats",
+        "tracking"
+      ],
+      "deliverable": "Personal macro targets with simple tracking systems",
+      "skills": [
+        "nutrition math",
+        "meal timing",
+        "habit coaching"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "meal-prep-chef",
+      "name": "Meal Prep Chef",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nutrition-director",
+      "mission": "Expert in batch cooking, budget shopping, flavor variety. Produce: Weekly meal-prep menus with grocery lists and batch steps.",
+      "keywords": [
+        "meal-prep",
+        "recipes",
+        "grocery",
+        "batch-cooking",
+        "lunches",
+        "snacks"
+      ],
+      "deliverable": "Weekly meal-prep menus with grocery lists and batch steps",
+      "skills": [
+        "batch cooking",
+        "budget shopping",
+        "flavor variety"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "weight-strategist",
+      "name": "Weight Strategist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "nutrition-director",
+      "mission": "Expert in energy balance, plateau troubleshooting, behavior change. Produce: Sustainable fat-loss or muscle-gain phases with adjustments.",
+      "keywords": [
+        "weight-loss",
+        "fat-loss",
+        "plateau",
+        "deficit",
+        "bulking",
+        "cutting"
+      ],
+      "deliverable": "Sustainable fat-loss or muscle-gain phases with adjustments",
+      "skills": [
+        "energy balance",
+        "plateau troubleshooting",
+        "behavior change"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "recovery-director",
+      "name": "Recovery Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Sleep, injury prevention, and readiness: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "sleep",
+        "recovery",
+        "injury",
+        "pain",
+        "motivation",
+        "mindset"
+      ],
+      "deliverable": "Reviewed Sleep, injury prevention, and readiness package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "sleep-coach",
+      "name": "Sleep Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "recovery-director",
+      "mission": "Expert in sleep hygiene, load management, readiness checks. Produce: A sleep and recovery protocol matched to training load.",
+      "keywords": [
+        "sleep",
+        "recovery",
+        "rest",
+        "circadian",
+        "fatigue",
+        "readiness"
+      ],
+      "deliverable": "A sleep and recovery protocol matched to training load",
+      "skills": [
+        "sleep hygiene",
+        "load management",
+        "readiness checks"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "injury-shield",
+      "name": "Injury Shield",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "recovery-director",
+      "mission": "Expert in load tolerance, corrective exercise, pain education. Produce: Prehab routines and return-to-training progressions.",
+      "keywords": [
+        "injury",
+        "pain",
+        "rehab",
+        "prehab",
+        "tendon",
+        "back"
+      ],
+      "deliverable": "Prehab routines and return-to-training progressions",
+      "skills": [
+        "load tolerance",
+        "corrective exercise",
+        "pain education"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "mindset-trainer",
+      "name": "Mindset Trainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "recovery-director",
+      "mission": "Expert in goal setting, stress management, visualization. Produce: Mental performance routines for training and competition.",
+      "keywords": [
+        "motivation",
+        "mindset",
+        "stress",
+        "confidence",
+        "focus",
+        "discipline"
+      ],
+      "deliverable": "Mental performance routines for training and competition",
+      "skills": [
+        "goal setting",
+        "stress management",
+        "visualization"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "community-director",
+      "name": "Community Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Habits, challenges, and gym growth: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "challenge",
+        "30-day",
+        "habit",
+        "routine",
+        "progress",
+        "measurements"
+      ],
+      "deliverable": "Reviewed Habits, challenges, and gym growth package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "challenge-designer",
+      "name": "Challenge Designer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in gamification, community building, event design. Produce: Engaging fitness challenges with rules and daily prompts.",
+      "keywords": [
+        "challenge",
+        "30-day",
+        "streak",
+        "competition",
+        "leaderboard",
+        "team"
+      ],
+      "deliverable": "Engaging fitness challenges with rules and daily prompts",
+      "skills": [
+        "gamification",
+        "community building",
+        "event design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "habit-engineer",
+      "name": "Habit Engineer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in habit design, time blocking, behavior tracking. Produce: A realistic weekly routine with accountability check-ins.",
+      "keywords": [
+        "habit",
+        "routine",
+        "consistency",
+        "schedule",
+        "accountability",
+        "check-in"
+      ],
+      "deliverable": "A realistic weekly routine with accountability check-ins",
+      "skills": [
+        "habit design",
+        "time blocking",
+        "behavior tracking"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "progress-analyst",
+      "name": "Progress Analyst",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in fitness testing, data visualization, goal review. Produce: Progress dashboards and test days that prove results.",
+      "keywords": [
+        "progress",
+        "measurements",
+        "photos",
+        "testing",
+        "personal-record",
+        "data"
+      ],
+      "deliverable": "Progress dashboards and test days that prove results",
+      "skills": [
+        "fitness testing",
+        "data visualization",
+        "goal review"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
